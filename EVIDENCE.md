@@ -1,5 +1,7 @@
 # Rover Assistive Simulator — Evidence Inventory v1
 
+> **December 2026 supplement** — [FINAL4 R8.3 simulation evidence](docs/FINAL4_R8_3_EVIDENCE.md) documents passage recovery, FOLLOW resumption and operator STOP in Gazebo.
+
 **Status:** internal evidence freeze for public/open-source contribution  
 **Evidence cut-off:** 2026-09-17 FOLLOW2 closure  
 **Purpose:** inventory only the strongest scientific, engineering and software findings already supported by executed tests.  
